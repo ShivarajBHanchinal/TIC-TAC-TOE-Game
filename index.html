@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <h1>Tic Tac Toe</h1>
+      <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle dark mode">
+        Dark Mode
+      </button>
+    </div>
+
+    <section class="scoreboard" aria-label="Score board">
+      <div class="score-card">
+        <span class="score-label">Player X</span>
+        <strong id="scoreX" class="score-value">0</strong>
+      </div>
+      <div class="score-card">
+        <span class="score-label">Player O</span>
+        <strong id="scoreO" class="score-value">0</strong>
+      </div>
+    </section>
+
+    <section class="game-controls" aria-label="Game controls">
+      <label for="gameModeSelect" class="control-label">Mode</label>
+      <select id="gameModeSelect" class="mode-select" aria-label="Select game mode">
+        <option value="two-player">2 Players</option>
+        <option value="single-player">Single Player (vs Bot)</option>
+      </select>
+    </section>
+
+    <p id="status" class="status">Player X's turn</p>
+
+    <section class="board" id="board" aria-label="Tic Tac Toe board">
+      <button class="cell" data-index="0" aria-label="Cell 1"></button>
+      <button class="cell" data-index="1" aria-label="Cell 2"></button>
+      <button class="cell" data-index="2" aria-label="Cell 3"></button>
+      <button class="cell" data-index="3" aria-label="Cell 4"></button>
+      <button class="cell" data-index="4" aria-label="Cell 5"></button>
+      <button class="cell" data-index="5" aria-label="Cell 6"></button>
+      <button class="cell" data-index="6" aria-label="Cell 7"></button>
+      <button class="cell" data-index="7" aria-label="Cell 8"></button>
+      <button class="cell" data-index="8" aria-label="Cell 9"></button>
+    </section>
+
+    <button id="restartBtn" class="restart-btn">Restart Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
